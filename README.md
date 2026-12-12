@@ -4,7 +4,7 @@ I'm Moonrise,
 
 I enjoy coding and working on 3D design and printing. Most of the projects I work on nowadays involve CAD or Arduino-type microcontrollers. I've also recently dabbled in a little self-hosting :)
 
-For more info on some projects I've worked on, check out [my website](https://moonrisesunset.github.io).
+For more info on some projects I've worked on, check out [my website](https://moonrisesunset.dev).
 
 # My Tech Stack
 
